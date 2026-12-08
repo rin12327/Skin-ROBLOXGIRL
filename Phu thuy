@@ -158,8 +158,8 @@ return {
 			{Name = "HumanoidRootPart", Class = "Part", Size = {2, 2, 1}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
 		},
 		Extras = {
-			{Name = "R6QualityHeadSkin", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "", Size = {1.1426581, 1.147047, 1.1427537}, Color = {248, 248, 248}, Material = "SmoothPlastic", Transparency = 0, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 7.2446138e-10, -2.98023224e-08, 7.24460159e-10, 0.9999996, -2.79397372e-09, -2.98023224e-08, -2.79397483e-09, 1}},
-			{Name = "R6QualityHeadFace", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "rbxassetid://127269428271336", Size = {1.1484001, 1.152811, 1.1484962}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0.01, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 7.2446138e-10, -2.98023224e-08, 7.24460159e-10, 0.9999996, -2.79397372e-09, -2.98023224e-08, -2.79397483e-09, 1}},
+			{Name = "R6QualityHeadSkin", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "", Size = {1.1426581, 1.147047, 1.1427537}, Color = {248, 248, 248}, Material = "SmoothPlastic", Transparency = 0, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1, 7.24456939e-10, -2.98023224e-08, 7.24462268e-10, 0.9999996, -2.79396417e-09, -2.98023224e-08, -2.79397128e-09, 0.9999998}},
+			{Name = "R6QualityHeadFace", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "rbxassetid://127269428271336", Size = {1.1484001, 1.152811, 1.1484962}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0.01, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1, 7.24456939e-10, -2.98023224e-08, 7.24462268e-10, 0.9999996, -2.79396417e-09, -2.98023224e-08, -2.79397128e-09, 0.9999998}},
 		},
 		Accessories = {
 			{
