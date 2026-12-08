@@ -140,28 +140,26 @@ return {
 	Char = {
 	},
 	RemovedAccessories = {},
-	RemovedClothing = {"Face"},
+	RemovedClothing = {},
 	Hidden = {
 	},
 	Avatar = {Assets = {}},
 	Body = {
-		{Part = "@Accessory (Meshes/waist ribbon (2)Accessory)", Prop = "C1", CF = {3.02147873e-05, -0.8999996, 0.374971, 1, 3.10862447e-15, 0, 5.32907052e-15, 1, -1.10134124e-13, 0, -1.11022302e-13, 1}, Size = {1.1, 1.1, 1.705}},
-		{Part = "@Accessory (Plane)", Prop = "C1", CF = {5.4363627e-06, -2.98023224e-07, -0.75001097, 1, -4.35929559e-09, -2.98023252e-07, 4.35929737e-09, 1, 6.63569022e-09, 2.98023252e-07, -6.63569111e-09, 1}, Size = {0.59993017, 0.15031284, 0.9395331}},
 	},
 	Full = {
 		Rig = "R6",
 		Body = {
+			{Name = "Head", Class = "Part", Size = {2, 1, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = true, Mesh = {Scale = {1, 1, 1}, Offset = {0, 0, 0}}, Decals = {{Name = "face", Texture = "rbxasset://textures/face.png", Transparency = 0, Face = "Front"}}},
 			{Name = "Torso", Class = "Part", Size = {2, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = true, Decals = {{Name = "roblox", Texture = "", Transparency = 0, Face = "Front"}}},
-			{Name = "Left Leg", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
-			{Name = "HumanoidRootPart", Class = "Part", Size = {2, 2, 1}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
-			{Name = "Head", Class = "Part", Size = {2, 1, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = true, Mesh = {Scale = {1, 1, 1}, Offset = {0, 0, 0}}},
 			{Name = "Left Arm", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false},
 			{Name = "Right Arm", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false},
+			{Name = "Left Leg", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
 			{Name = "Right Leg", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
+			{Name = "HumanoidRootPart", Class = "Part", Size = {2, 2, 1}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
 		},
 		Extras = {
-			{Name = "R6QualityHeadSkin", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "", Size = {1.1426581, 1.147047, 1.1427537}, Color = {248, 248, 248}, Material = "SmoothPlastic", Transparency = 0, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}},
-			{Name = "R6QualityHeadFace", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "rbxassetid://127269428271336", Size = {1.1484001, 1.152811, 1.1484962}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0.01, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}},
+			{Name = "R6QualityHeadSkin", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "", Size = {1.1426581, 1.147047, 1.1427537}, Color = {248, 248, 248}, Material = "SmoothPlastic", Transparency = 0, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 7.2446138e-10, -2.98023224e-08, 7.24460159e-10, 0.9999996, -2.79397372e-09, -2.98023224e-08, -2.79397483e-09, 1}},
+			{Name = "R6QualityHeadFace", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "rbxassetid://127269428271336", Size = {1.1484001, 1.152811, 1.1484962}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0.01, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000001, 7.2446138e-10, -2.98023224e-08, 7.24460159e-10, 0.9999996, -2.79397372e-09, -2.98023224e-08, -2.79397483e-09, 1}},
 		},
 		Accessories = {
 			{
@@ -207,16 +205,16 @@ return {
 			BodyColors = {Head = {248, 248, 248}, Torso = {248, 248, 248}, LeftArm = {248, 248, 248}, RightArm = {248, 248, 248}, LeftLeg = {248, 248, 248}, RightLeg = {248, 248, 248}},
 			CharacterMeshes = {},
 		},
-		DescAccessories = {},
+		DescAccessories = {{Id = 9481782649}, {Id = 9481786623}, {Id = 12465472210}, {Id = 86508340277550}, {Id = 90249983227077}, {Id = 113919062947618}, {Id = 125333270809823}, {Id = 132026708785141}},
 		Joints = {
-			{Path = "Torso/Left Hip", C0 = {-1, -1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}, C1 = {-0.5, 1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
-			{Path = "Torso/Left Shoulder", C0 = {-1, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}, C1 = {0.5, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
-			{Path = "Torso/Neck", C0 = {-0.000182983524, 0.9998197, -0.050073903, -1, 1.27962451e-07, 6.15976603e-10, 3.57179175e-10, 2.09547579e-09, 0.9999999, 1.20932953e-07, 1, -2.79396772e-09}, C1 = {0, -0.5, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}},
 			{Path = "Torso/Right Shoulder", C0 = {1, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}, C1 = {-0.5, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}},
+			{Path = "Torso/Left Shoulder", C0 = {-1, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}, C1 = {0.5, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
 			{Path = "Torso/Right Hip", C0 = {1, -1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}, C1 = {0.5, 1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}},
+			{Path = "Torso/Left Hip", C0 = {-1, -1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}, C1 = {-0.5, 1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
+			{Path = "Torso/Neck", C0 = {-0.000182983524, 0.9998197, -0.050073903, -1, 1.27962451e-07, 6.15976603e-10, 3.57179175e-10, 2.09547579e-09, 0.9999999, 1.20932953e-07, 1, -2.79396772e-09}, C1 = {0, -0.5, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}},
 			{Path = "HumanoidRootPart/RootJoint", C0 = {0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}, C1 = {0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}},
-			{Path = "Head/R6QualityHeadSkin/R6QualityWeld", C0 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
-			{Path = "Head/R6QualityHeadFace/R6QualityWeld", C0 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
+			{Path = "R6QualityHeadSkin/ExtraWeld", C0 = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
+			{Path = "R6QualityHeadFace/ExtraWeld", C0 = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
 		},
 	},
 }
