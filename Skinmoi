@@ -1,5 +1,5 @@
--- ============ DESIGN SAVE v6 (CHI KHOI DA LAM) ============
--- So part: 13
+-- ============ DESIGN SAVE v6 (FULL AVATAR) ============
+-- So part: 14
 -- CACH DOC (de lam nut MAC rieng sau nay):
 --   Parts[i].Parent : part nay dinh vao dau = ten bo phan nhan vat (LeftUpperArm...),
 --                     hoac "@TenPhuKien" (Handle cua phu kien/tool do), hoac "part:TenPartKhac".
@@ -12,22 +12,14 @@
 --   Parts[i].Dir    : (neu co) gioi han lo xo tung huong "Truoc,Sau,Trai,Phai,Tren,Duoi", n = dung gioi han chung.
 --   Parts[i].Flip   : {X,Y,Z} true/false = da lat guong theo truc nao (chi mesh).
 --   Parts duoc xep sao cho Parent luon nam TRUOC part con.
---   Hidden : bo phan/phu kien da cho tang hinh (co o ca 2 che do luu).
+--   Hidden : bo phan/phu kien da cho tang hinh (co o ca 2 che do luu, nap lai la tang hinh dung y nhu luc luu).
+--   Body : vi tri/kich thuoc bo phan co the / phu kien da chinh (CF = C0/C1 cua khop noi) (co o ca 2 che do luu).
 --   Char : thay doi thuoc tinh bo phan nhan vat.  RemovedAccessories / RemovedClothing : do da go.   (chi co o FULL AVATAR)
 --   Full : (chi FULL AVATAR) trang thai chinh xac cua tung bo phan, phu kien, quan ao, khop noi, ke ca tang hinh.
---   Avatar.Assets : danh sach ID vat pham da mac them.   Body : vi tri/kich thuoc bo phan co the da chinh (CF = C0/C1 cua khop noi).
+--   Avatar.Assets : danh sach ID vat pham da mac them.
 return {
 	Version = 6,
 	Parts = {
-		{
-			Name = "Ball3", Class = "MeshPart", Shape = "",
-			Parent = "Torso", Auto = false,
-			CF = {-0.4423903, 0.31380787, -0.45603257, 0.86597914, 0.000934973359, 0.50007915, -0.25025895, 0.86658126, 0.4317492, -0.4329556, -0.49903512, 0.7506753},
-			Size = {1.3299999, 1.2499999, 1.7799999},
-			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Spring", Stiff = 1100, Damp = 12, Limit = 1, Dir = "n,0.15,n,n,0.4,0.2",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
-		},
 		{
 			Name = "Mesh5", Class = "MeshPart", Shape = "",
 			Parent = "Torso", Auto = true,
@@ -38,58 +30,13 @@ return {
 			Mesh = {Id = "rbxassetid://8555283913", Texture = "", Mode = "MeshPart"},
 		},
 		{
-			Name = "Ball10", Class = "MeshPart", Shape = "",
-			Parent = "Torso", Auto = true,
-			CF = {-0.5193405, -1.1910756, 0.49859583, 1, 5.87276006e-09, 3.87430191e-07, -5.87289106e-09, 1, 2.55342094e-08, -3.87430191e-07, -2.55337174e-08, 1},
-			Size = {1.55, 1.5500001, 1.46},
-			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Spring", Stiff = 1500, Damp = 15, Limit = 0.4, Dir = "n,0,n,n,n,n",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
-		},
-		{
-			Name = "Ball11", Class = "MeshPart", Shape = "",
-			Parent = "Torso", Auto = true,
-			CF = {0.5408557, -1.1907711, 0.53127533, 1.0000033, 1.4745332e-05, 2.50339508e-06, -1.47453075e-05, 1, 1.03257698e-07, -2.89082527e-06, -1.03294042e-07, 1.0000017},
-			Size = {1.55, 1.5500001, 1.5400001},
-			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Spring", Stiff = 1500, Damp = 15, Limit = 0.4, Dir = "n,0,n,n,n,n",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
-		},
-		{
-			Name = "Ball2", Class = "MeshPart", Shape = "",
-			Parent = "Torso", Auto = true,
-			CF = {0.44267273, 0.31388196, -0.4561434, 0.8659394, -0.000149667263, -0.50007796, 0.2500098, 0.8661189, 0.43302155, 0.4329443, -0.4997868, 0.7501035},
-			Size = {1.3299999, 1.2499999, 1.7799999},
-			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Spring", Stiff = 1100, Damp = 12, Limit = 1, Dir = "n,0.15,n,n,0.4,0.2",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
-		},
-		{
 			Name = "Mesh8", Class = "MeshPart", Shape = "",
 			Parent = "Torso", Auto = true,
 			CF = {0.05987695, -0.12756222, -3.04948171e-05, 0.9975996, -1.02389208e-11, -2.38418579e-07, 1.02673425e-11, -1, -8.73340298e-08, -2.38418579e-07, 8.73016148e-08, -0.9975996},
 			Size = {1.7763196, 1.3301715, 1.0086492},
-			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Color = {213, 213, 213}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
 			Weld = "Hard", Stiff = 150, Damp = 8, Limit = 25,
 			Mesh = {Id = "rbxassetid://8555283913", Texture = "", Mode = "MeshPart"},
-		},
-		{
-			Name = "Ball10", Class = "MeshPart", Shape = "",
-			Parent = "part:Ball3", Auto = false,
-			CF = {0.01363136, 0.007878771, -0.55530876, 0.10527231, -0.023885138, -0.00533313677, -0.023656337, 0.90887535, 0.13488588, -0.00525077432, 0.13329378, 0.13295056},
-			Size = {0.60213476, 0.5670786, 0.77999985},
-			Color = {253, 227, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Hard", Stiff = 1100, Damp = 15, Limit = 1,
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
-		},
-		{
-			Name = "Ball12", Class = "MeshPart", Shape = "",
-			Parent = "part:Ball2", Auto = false,
-			CF = {-0.022519011, 0.036818217, -0.68148905, 0.4714046, 0.013759542, 0.00400449336, 0.014752373, 0.96257854, 0.08143562, 0.003340438, 0.08142363, 0.4937274},
-			Size = {0.60213476, 0.5670786, 0.45},
-			Color = {247, 217, 232}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Hard", Stiff = 1100, Damp = 15, Limit = 1,
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
 		},
 		{
 			Name = "Mesh13", Class = "MeshPart", Shape = "",
@@ -103,8 +50,8 @@ return {
 		{
 			Name = "Mesh6", Class = "MeshPart", Shape = "",
 			Parent = "Right Leg", Auto = false,
-			CF = {0.16226605, 0.11709123, 0.014006077, 2.98023224e-08, 9.07402153e-10, -0.5463337, 3.17110782e-09, 0.6837777, -1.23934996e-09, 0.5463337, 3.12577342e-09, 2.98023224e-08},
-			Size = {1.6736987, 2.2572398, 1.5579014},
+			CF = {0.16063127, 0.12508371, 0.013916016, 2.23517418e-08, 1.15808696e-09, -0.16306992, 3.59686503e-09, 0.31970158, -1.28836408e-09, 0.16306992, 3.57907481e-09, 2.23517418e-08},
+			Size = {1.6736987, 2.3072398, 1.5379014},
 			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
 			Weld = "Hard", Stiff = 150, Damp = 8, Limit = 25,
 			Mesh = {Id = "rbxassetid://16526110366", Texture = "", Mode = "MeshPart"},
@@ -112,29 +59,92 @@ return {
 		{
 			Name = "Mesh4", Class = "MeshPart", Shape = "",
 			Parent = "Left Leg", Auto = false,
-			CF = {-0.19434863, 0.123077385, -0.00523374742, -6.55651093e-07, 3.63215804e-07, -0.9721882, 1.35041773e-07, 0.9814027, -3.63681465e-07, 0.9721937, 1.45286322e-07, 6.85453415e-07},
-			Size = {1.6740001, 2.2670002, 1.567999},
+			CF = {-0.18524121, 0.13813694, -0.00531018, -8.63522291e-06, 5.34238825e-06, -0.466938, 2.05764695e-06, 0.60238725, -5.34264291e-06, 0.46701065, 2.06325512e-06, 8.64267349e-06},
+			Size = {1.6740001, 2.3170002, 1.527999},
 			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
 			Weld = "Hard", Stiff = 150, Damp = 8, Limit = 25,
 			Mesh = {Id = "rbxassetid://16526126138", Texture = "", Mode = "MeshPart"},
 		},
 		{
-			Name = "Ball12", Class = "MeshPart", Shape = "",
+			Name = "Ball16", Class = "MeshPart", Shape = "",
 			Parent = "Torso", Auto = true,
-			CF = {-0.4390564, -0.995636, -0.031036377, 1.0032545, -7.53905624e-07, -0.000120073557, -7.48317689e-07, 1.0001634, 2.19289213e-05, -0.000123769045, 2.18925998e-05, 1.0022378},
-			Size = {1.55, 1.0000001, 1.1599998},
+			CF = {-0.009997968, -1.025009, -0.020103544, 0.99979776, -6.69686528e-13, -1.86264515e-09, -6.71462885e-13, 0.9999616, 1.56603619e-11, 1.86264515e-09, 1.56177293e-11, 0.99979776},
+			Size = {2.58, 1.29, 1.4799998},
 			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Hard", Stiff = 1200, Damp = 30, Limit = 0.3, Dir = "n,0,n,n,n,n",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
+			Weld = "Hard", Stiff = 150, Damp = 8, Limit = 25,
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
 		},
 		{
 			Name = "Ball13", Class = "MeshPart", Shape = "",
-			Parent = "Torso", Auto = true,
-			CF = {0.4830017, -0.9956665, -0.00262451172, 0.9991432, -0.028587494, -0.000591278076, -0.028587483, 1.0005039, 0.000397377182, -0.000591933727, 0.000397371128, 0.9986694},
-			Size = {1.5499998, 1.0000001, 1.2599999},
+			Parent = "Torso", Auto = false,
+			CF = {0.6540015, 0.26020813, -1.2816916, 1.0062759, 2.47629472e-10, 0, 2.4764546e-10, 1, 9.33209066e-11, 0, 9.32978139e-11, 1.0062759},
+			Size = {0.45, 0.45, 0.19999999},
 			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
-			Weld = "Hard", Stiff = 1200, Damp = 30, Limit = 0.3, Dir = "n,0,n,n,n,n",
-			Mesh = {Id = "rbxassetid://1185246", Texture = "", Mode = "MeshPart"},
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Ball19", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = false,
+			CF = {0.45399284, 0.41023254, -0.66672325, 0.6776686, 0.030027032, -0.47625297, 0.24826683, 0.8312778, 0.43086728, 0.4062159, -0.5333421, 0.53949565},
+			Size = {1.2214816, 1.1200001, 1.6062964},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Mesh16", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = false,
+			CF = {-0.64887047, 0.26258087, -1.2965012, 43.33988, 0.000423073769, 0.000103175902, -8.37033804e-05, 0.00103156525, -42.53793, 0.000422477722, 4.537435, -0.00102129253},
+			Size = {0.19000001, 0.26423866, 0.19000001},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://16526126138", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Ball11", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = true,
+			CF = {0.55089366, -1.1907712, 0.53124994, 1.00001, 1.47454048e-05, 2.10106373e-06, -1.4745332e-05, 1, 1.03264185e-07, -3.28570604e-06, -1.03293701e-07, 1.0000049},
+			Size = {1.5699999, 1.5500001, 1.5400001},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "n,0,n,n,n,n",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Ball12", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = true,
+			CF = {-0.5293386, -1.1910782, 0.4985962, 1, 5.87263838e-09, 3.87430191e-07, -5.87301141e-09, 1, 2.55347068e-08, -3.87430191e-07, -2.553322e-08, 1},
+			Size = {1.5699999, 1.5500001, 1.46},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "n,0,n,n,n,n",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Ball14", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = false,
+			CF = {-0.6419811, 0.253685, -1.2793922, 1.0757036, -0.004857481, -0.004712224, 0.005206748, 0.9999805, -0.004244291, 0.00473278761, 0.003924226, 1.075708},
+			Size = {0.45, 0.45, 0.19999999},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Mesh15", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = false,
+			CF = {0.6540203, 0.2602234, -1.3019619, 1.1821034, -8.16583633e-06, 6.6235657e-06, -6.59376337e-06, 1.0356307e-06, -1.1177264, -8.40425491e-06, 1.057612, -1.13062561e-06},
+			Size = {0.19000001, 0.26423866, 0.19000001},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://16526126138", Texture = "", Mode = "MeshPart"},
+		},
+		{
+			Name = "Ball20", Class = "MeshPart", Shape = "",
+			Parent = "Torso", Auto = false,
+			CF = {-0.44363403, 0.41067505, -0.66116333, 0.5976471, -0.01814726, 0.41697294, -0.22174999, 0.8349184, 0.39963543, -0.35147905, -0.51483476, 0.4705171},
+			Size = {1.2214814, 1.1200001, 1.6262965},
+			Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false,
+			Weld = "Spring", Stiff = 1100, Damp = 10, Limit = 1, Dir = "0.2,n,n,n,0.4,0.5",
+			Mesh = {Id = "rbxassetid://554089739", Texture = "", Mode = "MeshPart"},
 		},
 	},
 	Char = {
@@ -142,9 +152,50 @@ return {
 	RemovedAccessories = {},
 	RemovedClothing = {},
 	Hidden = {
-		{Part = "Head", Transparency = 0},
+		{Part = "Left Leg", Transparency = 1},
+		{Part = "Right Leg", Transparency = 1},
+		{Part = "Torso", Transparency = 1},
 	},
 	Avatar = {Assets = {}},
 	Body = {
+	},
+	Full = {
+		Rig = "R6",
+		Body = {
+			{Name = "Head", Class = "Part", Size = {2, 1, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = true, Mesh = {Scale = {1, 1, 1}, Offset = {0, 0, 0}}, Decals = {{Name = "face", Texture = "rbxasset://textures/face.png", Transparency = 0, Face = "Front"}}},
+			{Name = "Torso", Class = "Part", Size = {2, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = true, Decals = {{Name = "roblox", Texture = "", Transparency = 0, Face = "Front"}}},
+			{Name = "Left Arm", Class = "Part", Size = {1, 2, 1}, Color = {255, 255, 255}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false},
+			{Name = "Right Arm", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 0, Reflectance = 0, CanCollide = false},
+			{Name = "Left Leg", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
+			{Name = "Right Leg", Class = "Part", Size = {1, 2, 1}, Color = {248, 248, 248}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
+			{Name = "HumanoidRootPart", Class = "Part", Size = {2, 2, 1}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 1, Reflectance = 0, CanCollide = false},
+		},
+		Extras = {
+			{Name = "R6QualityHeadSkin", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "", Size = {1.1426581, 1.147047, 1.1427537}, Color = {248, 248, 248}, Material = "SmoothPlastic", Transparency = 0, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000002, 6.98491931e-10, 0, 6.98491931e-10, 0.9999995, -4.65661287e-10, -2.98023224e-08, -9.31322575e-10, 0.99999994}},
+			{Name = "R6QualityHeadFace", Class = "MeshPart", Mode = "MeshPart", MeshId = "rbxassetid://134661304515708", TextureId = "rbxassetid://127269428271336", Size = {1.1484001, 1.152811, 1.1484962}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0.01, Reflectance = 0, Host = "Head", Rel = {0, 0, 0, 1.0000002, 6.98491931e-10, 0, 6.98491931e-10, 0.9999995, -4.65661287e-10, -2.98023224e-08, -9.31322575e-10, 0.99999994}},
+		},
+		Accessories = {
+			{
+				Name = "Accessory (Plane)", Class = "Accessory", Type = "Unknown", Layered = false,
+				Handle = {Mode = "Special", MeshId = "rbxassetid://17861302895", TextureId = "rbxassetid://17861302845", Size = {0.59993017, 0.15031284, 0.9395331}, Color = {163, 162, 165}, Material = "Plastic", Transparency = 0, Reflectance = 0, Scale = {0.15687482, 0.15687482, 0.17226289}},
+				Attachments = {{Name = "FaceFrontAttachment", CF = {-0.33660507, 0.13000011, -0.00343322754, 1.22464685e-16, 1.22464685e-16, 1, -1.22464685e-16, 1, -1.22464685e-16, -1, -1.22464685e-16, 1.22464685e-16}}},
+				Weld = {C0 = {-0.3251605, 0.27758056, -0.003316498, 0, 0, 1, 0, 1, 0, -1, 0, 0}, C1 = {5.4363627e-06, -2.98023224e-07, -0.75001097, 1, -4.35929559e-09, -2.98023252e-07, 4.35929737e-09, 1, 6.63569022e-09, 2.98023252e-07, -6.63569111e-09, 1}, P0H = true},
+			},
+		},
+		Clothing = {
+			BodyColors = {Head = {248, 248, 248}, Torso = {248, 248, 248}, LeftArm = {248, 248, 248}, RightArm = {248, 248, 248}, LeftLeg = {248, 248, 248}, RightLeg = {248, 248, 248}},
+			CharacterMeshes = {},
+		},
+		DescAccessories = {{Id = 9057436918}, {Id = 18721114434}, {Id = 77835465083154}, {Id = 81421819949769}, {Id = 81843648660605}, {Id = 120049173600243}, {Id = 132026708785141}},
+		Joints = {
+			{Path = "Torso/Right Shoulder", C0 = {1, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}, C1 = {-0.5, 0.5, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}},
+			{Path = "Torso/Left Shoulder", C0 = {-1.0000019, 0.5, -3.33066907e-16, 0, -6.66133815e-16, -0.9999999, -6.66133815e-16, 1, 6.66133815e-16, 0.9999999, -6.66133815e-16, 0}, C1 = {0.5, 0.5, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
+			{Path = "Torso/Right Hip", C0 = {1, -1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}, C1 = {0.5, 1, 0, 0, 0, 1, 0, 1, 0, -1, 0, 0}},
+			{Path = "Torso/Left Hip", C0 = {-1, -1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}, C1 = {-0.5, 1, 0, 0, 0, -1, 0, 1, 0, 1, 0, 0}},
+			{Path = "Torso/Neck", C0 = {-0.000182983524, 0.9998197, -0.050073903, -1, 1.27962451e-07, 6.15976603e-10, 3.57179175e-10, 2.09547579e-09, 0.9999999, 1.20932953e-07, 1, -2.79396772e-09}, C1 = {0, -0.5, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}},
+			{Path = "HumanoidRootPart/RootJoint", C0 = {0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}, C1 = {0, 0, 0, -1, 0, 0, 0, 0, 1, 0, 1, 0}},
+			{Path = "R6QualityHeadSkin/ExtraWeld", C0 = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
+			{Path = "R6QualityHeadFace/ExtraWeld", C0 = {0, 0, 0, 1.0000001, 4.65661287e-10, -2.98023224e-08, 4.65661287e-10, 0.9999998, -2.09547579e-09, -2.98023224e-08, -2.09547579e-09, 0.99999994}, C1 = {0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1}},
+		},
 	},
 }
